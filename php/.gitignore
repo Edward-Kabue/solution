@@ -1,0 +1,8 @@
+# Composer dependencies
+/vendor/
+composer.phar
+
+# Environment and secrets
+.env
+.env.*.local
+
